@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Дмитрий",
+        "email": "dema@gmail.com",
+        "city": "2006",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "name": "Усов",
+        "email": "usov@gmail.com",
+        "city": "2006",
+        "status": "active"
+    }
+]
